@@ -1,0 +1,22 @@
+# Generated decks and previews
+输出/
+output/
+dist/
+*.tmp.pptx
+~$*
+
+# Large local template libraries should not be committed
+*.ppt
+*.pptx
+*.pot
+*.potx
+*.pps
+*.ppsx
+
+# Local index thumbnails can be regenerated
+模板索引/thumbnails/
+template-index/thumbnails/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+interface:
+  display_name: "PPT方案规划"
+  short_description: "用原模板小改文字做美观方案 PPT，并配套讲解稿。"
+  brand_color: "#1E3A5F"
+  default_prompt: "Use $ppt方案规划 to turn my rough topic and notes into a polished PPT by modifying suitable original template pages, keeping the style beautiful, and creating a matching speech script."
+
+policy:
+  allow_implicit_invocation: false
